@@ -11,10 +11,11 @@ The app can pull this repo from GitHub and re-import it as cards are added.
   app can check it. Accents and articles do not matter when typing.
 - Several accepted answers are separated with a slash, for example
   `la abuela / la abuelita`. A part in brackets is optional when typing.
-- `(BQ)` after a Spanish word marks Barranquilla or costeño slang, for
-  example `la pelaíta (BQ)`. It is in brackets, so it never has to be typed.
-  Colombian words that are not specifically costeño are noted in the English
-  cue and tagged `colombia`. Everything else is general Spanish.
+- Barranquilla or costeño slang is marked in the English cue, for example
+  `little girl or kid (Barranquilla slang)`, and tagged `bq`. The Spanish
+  answer stays clean, with no marker to type or say. Colombian words that
+  are not specifically costeño are noted in the English cue and tagged
+  `colombia`. Everything else is general Spanish.
 - Tags are space-separated, for example `baby care colombia`. The deck is
   `Spanish`.
 
