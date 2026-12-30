@@ -12,7 +12,7 @@ The app can pull this repo from GitHub and re-import it as cards are added.
 - Several accepted answers are separated with a slash, for example
   `la abuela / la abuelita`. A part in brackets is optional when typing.
 - Barranquilla or costeño slang is marked in the English cue, for example
-  `little girl or kid (Barranquilla slang)`, and tagged `bq`. The Spanish
+  `kid or young person (Barranquilla slang)`, and tagged `bq`. The Spanish
   answer stays clean, with no marker to type or say. Colombian words that
   are not specifically costeño are noted in the English cue and tagged
   `colombia`. Everything else is general Spanish.
